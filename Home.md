@@ -13,3 +13,5 @@ These are created by users, and are not guaranteed to be correct. However, they 
 * [Rabobank](https://raw.githubusercontent.com/firefly-iii/import-configurations/master/nl/rabobank/default.json)
 * ABN Amro
 * ING
+
+If you wish to contribute your configuration file, please [create a pull request](https://github.com/firefly-iii/import-configurations/pulls) or [send me an email](mailto:thegrumpydictator@gmail.com) with your configuration file.
