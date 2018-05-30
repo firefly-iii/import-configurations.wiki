@@ -16,4 +16,4 @@ These are created by users, and are not guaranteed to be correct. However, they 
 * [bunq](https://github.com/firefly-iii/import-configurations/blob/master/nl/bunq/bunq.json)
 * [SNS](https://github.com/firefly-iii/import-configurations/blob/master/nl/sns/default.json)
 
-If you wish to contribute your configuration file, please [create a pull request](https://github.com/firefly-iii/import-configurations/pulls) or [send me an email](mailto:thegrumpydictator@gmail.com) with your configuration file.
+If you wish to contribute your configuration file, please [create a pull request](https://github.com/firefly-iii/import-configurations/pulls) or [send me an email](mailto:thegrumpydictator@gmail.com) with your configuration file. Sharing your configuration file will not expose your financial details.
