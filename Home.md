@@ -11,7 +11,7 @@ These are created by users, and are not guaranteed to be correct. However, they 
 
 ### The Netherlands
 * [Rabobank (txt)](https://raw.githubusercontent.com/firefly-iii/import-configurations/master/nl/rabobank/rabobank-txt.json)
-* [Rabobank (CSV)(https://raw.githubusercontent.com/firefly-iii/import-configurations/master/nl/rabobank/rabobank-csv.json)
+* [Rabobank (CSV)](https://raw.githubusercontent.com/firefly-iii/import-configurations/master/nl/rabobank/rabobank-csv.json)
 * ABN AMRO
 * [ING](https://raw.githubusercontent.com/firefly-iii/import-configurations/master/nl/ing/default.json)
 * [bunq](https://github.com/firefly-iii/import-configurations/blob/master/nl/bunq/default.json)
