@@ -7,6 +7,7 @@ These are created by users, and are not guaranteed to be correct. However, they 
 
 ### Firefly III
 * [v4.1.4](https://raw.githubusercontent.com/firefly-iii/import-configurations/master/firefly-iii/4.1.4.json)
+* [v4.6.11](https://raw.githubusercontent.com/firefly-iii/import-configurations/master/firefly-iii/4.6.11.json)
 
 
 ### The Netherlands
