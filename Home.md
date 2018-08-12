@@ -12,7 +12,7 @@ These are created by users, and are not guaranteed to be correct. However, they 
 
 ### The Netherlands
 * [Rabobank (new CSV)](https://github.com/firefly-iii/import-configurations/blob/master/nl/rabobank/rabobank-new-csv-format.json)
-* ABN AMRO
+* [ABN AMRO](https://github.com/firefly-iii/import-configurations/blob/master/nl/abnamro/default.json)
 * [ING](https://raw.githubusercontent.com/firefly-iii/import-configurations/master/nl/ing/default.json)
 * [bunq](https://github.com/firefly-iii/import-configurations/blob/master/nl/bunq/default.json)
 * [SNS](https://github.com/firefly-iii/import-configurations/blob/master/nl/sns/default.json)
