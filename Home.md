@@ -17,6 +17,11 @@ These are created by users, and are not guaranteed to be correct. However, they 
 * [bunq](https://github.com/firefly-iii/import-configurations/blob/master/nl/bunq/default.json)
 * [SNS](https://github.com/firefly-iii/import-configurations/blob/master/nl/sns/default.json)
 
+### Switserland
+* [Credit Suisse](https://github.com/firefly-iii/import-configurations/blob/master/ch/creditsuisse/default.json)
+* [Swisscard](https://github.com/firefly-iii/import-configurations/blob/master/ch/swisscard/default.json)
+
+
 ### US
 * [Wells Fargo](https://github.com/firefly-iii/import-configurations/blob/master/us/wellsfargo/default.json)
 
